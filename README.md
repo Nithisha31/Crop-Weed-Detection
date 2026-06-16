@@ -1,1 +1,1 @@
-# Crop-Weed-Detection
+# Upskill campus
